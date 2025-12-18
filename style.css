@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background-color: #1F2937;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 100px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #E5E7EB;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  background-color: #1F2937;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 100px;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 450px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero-text p {
+  color: #E5E7EB;
+  margin: 15px 0;
+}
+
+.hero-text button {
+  background-color: #3882F6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.image-placeholder {
+  background-color: #6B7280;
+  color: white;
+  padding: 80px;
+  text-align: center;
+}
+
+/* INFO SECTION */
+.info {
+  padding: 60px 100px;
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  max-width: 150px;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  border: 3px solid #3882F6;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* QUOTE */
+.quote {
+  background-color: #E5E7EB;
+  padding: 80px 150px;
+}
+
+.quote-text {
+  font-size: 28px;
+  font-style: italic;
+  color: #1F2937;
+}
+
+.quote-author {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* CTA */
+.cta {
+  padding: 60px 100px;
+}
+
+.cta-box {
+  background-color: #3882F6;
+  color: white;
+  padding: 40px 60px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta-button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #1F2937;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
